@@ -1,0 +1,1 @@
+# prepare firebase.json and google-services.json
