@@ -1,3 +1,5 @@
+## Test RepeatAdd can works properly.
+
 Steps
 1. Run start_emulator.bat.
 2. Run the debug app on the Android emulator, sign in, and add a monthly RepeatAdd. Sign up or sign in while the emulators are running: the Functions emulator's onUserCreate creates the user's settings, and the job needs them.
